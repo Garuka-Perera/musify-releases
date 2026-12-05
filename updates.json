@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "android": {
-    "version": "1.6.4",
-    "versionCode": 25,
-    "url": "https://github.com/Garuka-Perera/musify-releases/releases/download/android-v1.6.4/Musify-Android-1.6.4.apk",
-    "notes": "Discover playlist loading improvements, audio URL caching, and playback recovery.",
-    "sha256": "db861df985001e2e2599048072b85f85c4fd3d82ccb190f04d6693162cdad17a"
+    "version": "1.6.5",
+    "versionCode": 35,
+    "url": "https://github.com/Garuka-Perera/musify-releases/releases/download/v1.6.5/Musify-1.6.5.apk",
+    "sha256": "PASTE_SHA256_HERE",
+    "notes": "Wrapped, Feel the beat, moving cover, crossfade, gapless, YouTube Music lyrics, Musify accounts with sync, recommendations and new settings."
   }
 }
