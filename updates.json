@@ -1,10 +1,7 @@
-{
-  "schema": 1,
   "android": {
-    "version": "1.6.5",
-    "versionCode": 35,
-    "url": "https://github.com/Garuka-Perera/musify-releases/releases/download/v1.6.5/Musify-1.6.5.apk",
+    "version": "1.6.6",
+    "versionCode": 36,
+    "url": "https://github.com/Garuka-Perera/musify-releases/releases/download/v1.6.6/Musify-1.6.6.apk",
     "sha256": "PASTE_SHA256_HERE",
-    "notes": "Wrapped, Feel the beat, moving cover, crossfade, gapless, YouTube Music lyrics, Musify accounts with sync, recommendations and new settings."
+    "notes": "What's new in 1.6.6\n• New glass look and full-screen cover on Now Playing\n• Sharp, high-quality covers\n• Follow artists, new artist pages\n• Exact artist songs and album tracks\n• Daily Mixes on Home\n• Import from Spotify\n• Fixes: profile crash, widget resume, back buttons"
   }
-}
