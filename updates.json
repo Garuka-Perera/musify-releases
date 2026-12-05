@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "android": {
-    "version": "1.6.6",
-    "versionCode": 36,
-    "url": "https://github.com/Garuka-Perera/musify-releases/releases/download/android-v1.6.6/Musify.v1.6.6.apk",
-    "sha256": "86ac942296a78161d6a90d2a1df44b715ec4388ac77a2c0992f7fa6fbd3cb04e",
-    "notes": "What's new in 1.6.6\n• New glass look and full-screen cover on Now Playing\n• Sharp, high-quality covers\n• Follow artists, new artist pages\n• Exact artist songs and album tracks\n• Daily Mixes on Home\n• Import from Spotify\n• Fixes: profile crash, widget resume, back buttons"
+    "version": "1.6.7",
+    "versionCode": 37,
+    "url": "https://github.com/Garuka-Perera/musify-releases/releases/download/android-v1.6.7/Musify-1.6.7.apk",
+    "sha256": "11bf56e5813a5b0ebb818e159805f96506b36cd2ab0ce3f83a19c34822960e89",
+    "notes": "What's new in 1.6.7\n• Updates download and install inside the app\n• New song menu: Play next, Start radio, sleep timer and more\n• Home: New releases and Trending songs by your genres\n• Scrolling Good evening header"
   }
 }
