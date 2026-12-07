@@ -6,5 +6,11 @@
     "url": "https://github.com/Garuka-Perera/musify-releases/releases/download/android-v1.6.8/Musify-1.6.8.apk",
     "sha256": "b080599be151554f4d5c6eee7ec89eb1b03bb05566e08e6f58f17fce6cdde105",
     "notes": "Bug fixes: EQ sound, Home scrolling, seeking in long songs, faster artist and album pages. Now supports Android 10+."
+  },
+  "windows": {
+    "version": "1.6.8",
+    "url": "https://github.com/Garuka-Perera/musify-releases/releases/download/windows-v1.6.8/Musify-Setup-1.6.8.exe",
+    "sha256": "1e2ad77cf0a93cc2bab27ad35dd25eb5a0aa4edaa5af41b240ffd456845ceef8",
+    "notes": "Musify for Windows: glassy Spotify-style app with synced lyrics, Wrapped, crossfade, EQ and one account with your phone."
   }
 }
