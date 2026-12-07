@@ -1,10 +1,7 @@
-{
-  "schema": 1,
   "android": {
-    "version": "1.6.7",
-    "versionCode": 37,
-    "url": "https://github.com/Garuka-Perera/musify-releases/releases/download/android-v1.6.7/Musify-1.6.7.apk",
-    "sha256": "cceb9bb06a9fb0e50c54ee1e7ad88ee698e0b83625a0effbbccc2768665e1d33",
-    "notes": "What's new in 1.6.7\n• Updates download and install inside the app\n• New song menu: Play next, Start radio, sleep timer and more\n• Home: New releases and Trending songs by your genres\n• Scrolling Good evening header"
+    "version": "1.6.8",
+    "versionCode": 38,
+    "url": "https://github.com/Garuka-Perera/musify-releases/releases/download/android-v1.6.8/Musify-1.6.8.apk",
+    "sha256": "b080599be151554f4d5c6eee7ec89eb1b03bb05566e08e6f58f17fce6cdde105",
+    "notes": "Bug fixes: EQ sound, Home scrolling, seeking in long songs, faster artist and album pages. Now supports Android 10+."
   }
-}
