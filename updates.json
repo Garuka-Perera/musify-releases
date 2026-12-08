@@ -8,9 +8,9 @@
     "notes": "Sign in with Google, automatic updates, draggable equalizer, better seek bar, Android 10 fixes."
   },
   "windows": {
-    "version": "1.6.8",
-    "url": "https://github.com/Garuka-Perera/musify-releases/releases/download/windows-v1.6.8/Musify-Setup-1.6.8.exe",
-    "sha256": "1e2ad77cf0a93cc2bab27ad35dd25eb5a0aa4edaa5af41b240ffd456845ceef8",
-    "notes": "Musify for Windows: glassy Spotify-style app with synced lyrics, Wrapped, crossfade, EQ and one account with your phone."
+    "version": "1.6.9",
+    "url": "https://github.com/Garuka-Perera/musify-releases/releases/download/windows-v1.6.9/Musify-Setup-1.6.9.exe",
+    "sha256": "0e6fe73d4e241e14367b1d0a48017330f6f961120412e73e378a71a433b72a2d",
+    "notes": "Sign in with Google, and one-click updates."
   }
 }
