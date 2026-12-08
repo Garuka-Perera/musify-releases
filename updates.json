@@ -1,11 +1,9 @@
-{
-  "schema": 1,
   "android": {
-    "version": "1.6.8",
-    "versionCode": 38,
-    "url": "https://github.com/Garuka-Perera/musify-releases/releases/download/android-v1.6.8/Musify-1.6.8.apk",
-    "sha256": "b080599be151554f4d5c6eee7ec89eb1b03bb05566e08e6f58f17fce6cdde105",
-    "notes": "Bug fixes: EQ sound, Home scrolling, seeking in long songs, faster artist and album pages. Now supports Android 10+."
+    "version": "1.6.9",
+    "versionCode": 39,
+    "url": "https://github.com/Garuka-Perera/musify-releases/releases/download/android-v1.6.9/Musify-1.6.9.apk",
+    "sha256": "7af396d075f2ba96c2173beaf5fdd16f8f8ea1ad69174a10f9ad7db42e5a7959",
+    "notes": "Sign in with Google, automatic updates, draggable equalizer, better seek bar, Android 10 fixes."
   },
   "windows": {
     "version": "1.6.8",
