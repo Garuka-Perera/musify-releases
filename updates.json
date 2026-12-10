@@ -1,16 +1,16 @@
 {
   "schema": 1,
   "android": {
-    "version": "1.6.9",
-    "versionCode": 39,
-    "url": "https://github.com/Garuka-Perera/musify-releases/releases/download/android-v1.6.9/Musify-1.6.9.apk",
-    "sha256": "7af396d075f2ba96c2173beaf5fdd16f8f8ea1ad69174a10f9ad7db42e5a7959",
-    "notes": "Sign in with Google, automatic updates, draggable equalizer, better seek bar, Android 10 fixes."
+    "version": "1.7.0",
+    "versionCode": 40,
+    "url": "https://github.com/Garuka-Perera/musify-releases/releases/download/android-v1.7.0/Musify-1.7.0.apk",
+    "sha256": "4cb4ebce42e2d5a56211df81ab29cfa0774c34882390d91c1031f6572ea1b360",
+    "notes": "Profile photos, friends and live activity, pick up where you left off, Lite mode, skip silence, more lyrics, moving covers, sharper covers, smoother VPN playback."
   },
   "windows": {
-    "version": "1.6.9",
-    "url": "https://github.com/Garuka-Perera/musify-releases/releases/download/windows-v1.6.9/Musify-Setup-1.6.9.exe",
-    "sha256": "0e6fe73d4e241e14367b1d0a48017330f6f961120412e73e378a71a433b72a2d",
-    "notes": "Sign in with Google, and one-click updates."
+    "version": "1.7.0",
+    "url": "https://github.com/Garuka-Perera/musify-releases/releases/download/windows-v1.7.0/Musify-Setup-1.7.0.exe",
+    "sha256": "79f5cb0a1d3514f0758d0e5fb5559fc7cd549dba5592f37e922f15198d8e467a",
+    "notes": "Profile photos, friends and live activity, pick up where you left off, more lyrics sources."
   }
 }
