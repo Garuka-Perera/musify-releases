@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "android": {
-    "version": "1.7.0",
-    "versionCode": 40,
-    "url": "https://github.com/Garuka-Perera/musify-releases/releases/download/android-v1.7.0/Musify-1.7.0.apk",
-    "sha256": "4cb4ebce42e2d5a56211df81ab29cfa0774c34882390d91c1031f6572ea1b360",
-    "notes": "Profile photos, friends and live activity, pick up where you left off, Lite mode, skip silence, more lyrics, moving covers, sharper covers, smoother VPN playback."
+    "version": "1.8.0",
+    "versionCode": 41,
+    "url": "https://github.com/Garuka-Perera/musify-releases/releases/download/android-v1.8.0/Musify-1.8.0.apk",
+    "sha256": "a12c615e39d7d99326ce983a2d345f8570bdb59ab140c8c594231cfaef8b0576",
+    "notes": "Musify 1.8: faster playback, liquid glass, search filters, private messages, charts with photos, lyrics translation and automatic updates."
   },
   "windows": {
     "version": "1.7.0",
