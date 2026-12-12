@@ -7,10 +7,10 @@
     "sha256": "a12c615e39d7d99326ce983a2d345f8570bdb59ab140c8c594231cfaef8b0576",
     "notes": "Musify 1.8: faster playback, liquid glass, search filters, private messages, charts with photos, lyrics translation and automatic updates."
   },
-  "windows": {
-    "version": "1.7.0",
-    "url": "https://github.com/Garuka-Perera/musify-releases/releases/download/windows-v1.7.0/Musify-Setup-1.7.0.exe",
-    "sha256": "79f5cb0a1d3514f0758d0e5fb5559fc7cd549dba5592f37e922f15198d8e467a",
-    "notes": "Profile photos, friends and live activity, pick up where you left off, more lyrics sources."
+    "windows": {
+    "version": "1.8.0",
+    "url": "https://github.com/Garuka-Perera/musify-releases/releases/download/windows-v1.8.0/Musify-Setup-1.8.0.exe",
+    "sha256": "3d043cc8abe57af7e8d8306b1c6768afd56e732cce93376f4bfc409996e40f9a",
+    "notes": "Social with private messages, community chat and charts, search with videos, lyrics translation, Last.fm and automatic updates."
   }
 }
