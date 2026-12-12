@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "android": {
-    "version": "1.8.0",
-    "versionCode": 41,
-    "url": "https://github.com/Garuka-Perera/musify-releases/releases/download/android-v1.8.0/Musify-1.8.0.apk",
-    "sha256": "a12c615e39d7d99326ce983a2d345f8570bdb59ab140c8c594231cfaef8b0576",
-    "notes": "Musify 1.8: faster playback, liquid glass, search filters, private messages, charts with photos, lyrics translation and automatic updates."
+    "version": "1.8.1",
+    "versionCode": 42,
+    "url": "https://github.com/Garuka-Perera/musify-releases/releases/download/android-v1.8.1/Musify-1.8.1.apk",
+    "sha256": "5805ee330f50894138ade6eabee5bf6724b653b63302b45e5ac6f4ce31478b2d",
+        "notes": "Musify 1.8.1: slim 5×1 widget, like and skip from widgets and notifications, reverb rooms, one-tap Google sign-in and a data counter."
   },
     "windows": {
     "version": "1.8.0",
