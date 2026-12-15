@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "android": {
-    "version": "1.8.2",
-    "versionCode": 43,
-    "url": "https://github.com/Garuka-Perera/musify-releases/releases/download/android-v1.8.2/Musify-1.8.2.apk",
-    "sha256": "6470693af7b4d05714da2d19e93c917fcdb97c65c5d632e45316dbfa54c05f3f",
-    "notes": "Musify 1.8.2: the equalizer, bass boost and reverb now work on every phone."
+    "android": {
+    "version": "1.8.3",
+    "versionCode": 44,
+    "url": "https://github.com/Garuka-Perera/musify-releases/releases/download/android-v1.8.3/Tunvy-1.8.3.apk",
+    "sha256": "660fa33f6b8521ba7cf26d529415480da49d64b4aac41ab7943d780224889e21",
+    "notes": "Musify is now Tunvy! New name and icon, faster private messages, and clearer Charts."
   },
   "windows": {
     "version": "1.8.0",
