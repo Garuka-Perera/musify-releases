@@ -1,13 +1,13 @@
 {
   "schema": 1,
   "android": {
-    "version": "1.8.1",
-    "versionCode": 42,
-    "url": "https://github.com/Garuka-Perera/musify-releases/releases/download/android-v1.8.1/Musify-1.8.1.apk",
-    "sha256": "5805ee330f50894138ade6eabee5bf6724b653b63302b45e5ac6f4ce31478b2d",
-        "notes": "Musify 1.8.1: slim 5×1 widget, like and skip from widgets and notifications, reverb rooms, one-tap Google sign-in and a data counter."
+    "version": "1.8.2",
+    "versionCode": 43,
+    "url": "https://github.com/Garuka-Perera/musify-releases/releases/download/android-v1.8.2/Musify-1.8.2.apk",
+    "sha256": "6470693af7b4d05714da2d19e93c917fcdb97c65c5d632e45316dbfa54c05f3f",
+    "notes": "Musify 1.8.2: the equalizer, bass boost and reverb now work on every phone."
   },
-    "windows": {
+  "windows": {
     "version": "1.8.0",
     "url": "https://github.com/Garuka-Perera/musify-releases/releases/download/windows-v1.8.0/Musify-Setup-1.8.0.exe",
     "sha256": "3d043cc8abe57af7e8d8306b1c6768afd56e732cce93376f4bfc409996e40f9a",
