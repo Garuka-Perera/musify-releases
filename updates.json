@@ -1,11 +1,11 @@
 {
   "schema": 1,
     "android": {
-    "version": "1.8.3",
-    "versionCode": 44,
-    "url": "https://github.com/Garuka-Perera/musify-releases/releases/download/android-v1.8.3/Tunvy-1.8.3.apk",
-    "sha256": "660fa33f6b8521ba7cf26d529415480da49d64b4aac41ab7943d780224889e21",
-    "notes": "Musify is now Tunvy! New name and icon, faster private messages, and clearer Charts."
+    "version": "1.8.4",
+    "versionCode": 45,
+    "url": "https://github.com/Garuka-Perera/musify-releases/releases/download/android-v1.8.4/Tunvy-1.8.4.apk",
+    "sha256": "9ea8f408f2ce50b9048a2652ee8a21add1f621e6090adc715efaeb7fb88cc6bd",
+    "notes": "Tunvy 1.8.4: the Sound panel now works on every phone, including Honor."
   },
   "windows": {
     "version": "1.8.0",
