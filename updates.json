@@ -1,11 +1,11 @@
 {
   "schema": 1,
     "android": {
-    "version": "1.8.4",
-    "versionCode": 45,
-    "url": "https://github.com/Garuka-Perera/musify-releases/releases/download/android-v1.8.4/Tunvy-1.8.4.apk",
-    "sha256": "9ea8f408f2ce50b9048a2652ee8a21add1f621e6090adc715efaeb7fb88cc6bd",
-    "notes": "Tunvy 1.8.4: the Sound panel now works on every phone, including Honor."
+    "version": "1.8.5",
+    "versionCode": 46,
+    "url": "https://github.com/Garuka-Perera/musify-releases/releases/download/android-v1.8.5/Tunvy-1.8.5.apk",
+    "sha256": "15c9a5c9b85fefa82bb9189c13e184b7c233332415967dd7f0dba0ca9fd2753f",
+    "notes": "Tunvy 1.8.5: a volume bar like on iPhone, and a music visualizer (Settings → Player)."
   },
   "windows": {
     "version": "1.8.0",
