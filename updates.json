@@ -1,6 +1,6 @@
 {
   "schema": 1,
-    "android": {
+  "android": {
     "version": "1.8.5",
     "versionCode": 46,
     "url": "https://github.com/Garuka-Perera/musify-releases/releases/download/android-v1.8.5/Tunvy-1.8.5.apk",
@@ -12,5 +12,16 @@
     "url": "https://github.com/Garuka-Perera/musify-releases/releases/download/windows-v1.8.0/Musify-Setup-1.8.0.exe",
     "sha256": "3d043cc8abe57af7e8d8306b1c6768afd56e732cce93376f4bfc409996e40f9a",
     "notes": "Social with private messages, community chat and charts, search with videos, lyrics translation, Last.fm and automatic updates."
+  },
+  "ios": {
+    "version": "1.0.0",
+    "build": 55,
+    "url": "https://raw.githubusercontent.com/Garuka-Perera/Musify_Website/main/ios/Tunvy-iOS-1.0.0.ipa",
+    "page": "ios/Tunvy-iOS-1.0.0.ipa",
+    "source": "https://raw.githubusercontent.com/Garuka-Perera/Musify_Website/main/ios/source.json",
+    "sha256": "f62bca585592c88e3150f6fdc759c4adb811fcf2642c3aeb077c1293d302172d",
+    "size": 1535607,
+    "requires": "iOS 18+ · with SideStore",
+    "notes": "The first Tunvy for iPhone: instant streaming, synced lyrics with karaoke, EQ and bass boost, offline downloads, Jams, Ranks and Wrapped."
   }
 }
