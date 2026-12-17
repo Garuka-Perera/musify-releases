@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "android": {
-    "version": "1.8.5",
-    "versionCode": 46,
-    "url": "https://github.com/Garuka-Perera/musify-releases/releases/download/android-v1.8.5/Tunvy-1.8.5.apk",
-    "sha256": "15c9a5c9b85fefa82bb9189c13e184b7c233332415967dd7f0dba0ca9fd2753f",
-    "notes": "Tunvy 1.8.5: a volume bar like on iPhone, and a music visualizer (Settings → Player)."
+    "version": "1.8.6",
+    "versionCode": 47,
+    "url": "https://github.com/Garuka-Perera/musify-releases/raw/main/android/Tunvy-1.8.6.apk",
+    "sha256": "6e80d0b2a1f00790d02cea703c60e0035a60536e96e8eb2b721de39c93262427",
+    "notes": "Merry Christmas! Clearer sound (always the original mix), faster starts, a festive Home and safer updates."
   },
   "windows": {
     "version": "1.8.0",
