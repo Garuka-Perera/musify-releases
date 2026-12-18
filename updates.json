@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "android": {
-    "version": "1.8.6",
-    "versionCode": 47,
-    "url": "https://github.com/Garuka-Perera/musify-releases/raw/main/android/Tunvy-1.8.6.apk",
-    "sha256": "6e80d0b2a1f00790d02cea703c60e0035a60536e96e8eb2b721de39c93262427",
-    "notes": "Merry Christmas! Clearer sound (always the original mix), faster starts, a festive Home and safer updates."
+    "version": "1.8.7",
+    "versionCode": 48,
+    "url": "https://github.com/Garuka-Perera/musify-releases/raw/main/android/Tunvy-1.8.7.apk",
+    "sha256": "5ee915ab99a0b7dd86deec201a162276cb9a70f26f92ead82a16305473b5991f",
+    "notes": "Message notifications even when Tunvy is closed, top Sinhala and English songs on Home (Tamil and Hindi in Settings), songs like your last one, and autoplay that keeps the same kind of music going."
   },
   "windows": {
     "version": "1.8.0",
@@ -14,14 +14,14 @@
     "notes": "Social with private messages, community chat and charts, search with videos, lyrics translation, Last.fm and automatic updates."
   },
   "ios": {
-    "version": "1.0.0",
-    "build": 55,
-    "url": "https://raw.githubusercontent.com/Garuka-Perera/Musify_Website/main/ios/Tunvy-iOS-1.0.0.ipa",
-    "page": "ios/Tunvy-iOS-1.0.0.ipa",
+    "version": "1.1.0",
+    "build": 56,
+    "url": "https://raw.githubusercontent.com/Garuka-Perera/Musify_Website/main/ios/Tunvy-iOS-1.1.0.ipa",
+    "page": "ios/Tunvy-iOS-1.1.0.ipa",
     "source": "https://raw.githubusercontent.com/Garuka-Perera/Musify_Website/main/ios/source.json",
-    "sha256": "f62bca585592c88e3150f6fdc759c4adb811fcf2642c3aeb077c1293d302172d",
-    "size": 1535607,
+    "sha256": "e63186ddf7021f0f888f9fa896704ad8b5ce10212b9232c3c38a2d7b72988c5c",
+    "size": 1560942,
     "requires": "iOS 18+ · with SideStore",
-    "notes": "The first Tunvy for iPhone: instant streaming, synced lyrics with karaoke, EQ and bass boost, offline downloads, Jams, Ranks and Wrapped."
+    "notes": "Notifications when a friend messages you, top songs in Sinhala and English (Tamil and Hindi in Settings), and the Tunvy name with a capital T."
   }
 }
