@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "android": {
-    "version": "1.8.7",
-    "versionCode": 48,
-    "url": "https://github.com/Garuka-Perera/musify-releases/raw/main/android/Tunvy-1.8.7.apk",
-    "sha256": "5ee915ab99a0b7dd86deec201a162276cb9a70f26f92ead82a16305473b5991f",
-    "notes": "Message notifications even when Tunvy is closed, top Sinhala and English songs on Home (Tamil and Hindi in Settings), songs like your last one, and autoplay that keeps the same kind of music going."
+    "version": "1.8.8",
+    "versionCode": 49,
+    "url": "https://github.com/Garuka-Perera/musify-releases/raw/main/android/Tunvy-1.8.8.apk",
+    "sha256": "cfdf3cb623709476bdb9f1240085e1b1a589e0f3af568ff380c6d7b325a7f5dd",
+    "notes": "Songs that used to skip with a source error now play a matching upload, High quality is on by default on mobile data too, a Karaoke voice slider in Sound, and Report a bug in Settings."
   },
   "windows": {
     "version": "1.8.0",
@@ -14,14 +14,14 @@
     "notes": "Social with private messages, community chat and charts, search with videos, lyrics translation, Last.fm and automatic updates."
   },
   "ios": {
-    "version": "1.1.0",
-    "build": 56,
-    "url": "https://raw.githubusercontent.com/Garuka-Perera/Musify_Website/main/ios/Tunvy-iOS-1.1.0.ipa",
-    "page": "ios/Tunvy-iOS-1.1.0.ipa",
+    "version": "1.1.1",
+    "build": 57,
+    "url": "https://raw.githubusercontent.com/Garuka-Perera/Musify_Website/main/ios/Tunvy-iOS-1.1.1.ipa",
+    "page": "ios/Tunvy-iOS-1.1.1.ipa",
     "source": "https://raw.githubusercontent.com/Garuka-Perera/Musify_Website/main/ios/source.json",
-    "sha256": "e63186ddf7021f0f888f9fa896704ad8b5ce10212b9232c3c38a2d7b72988c5c",
-    "size": 1560942,
+    "sha256": "1a99db652b395bc1f86f6b3470b7831010a1bb79db78d4f2bd1971f22b8a8eee",
+    "size": 1574777,
     "requires": "iOS 18+ · with SideStore",
-    "notes": "Notifications when a friend messages you, top songs in Sinhala and English (Tamil and Hindi in Settings), and the Tunvy name with a capital T."
+    "notes": "Songs that used to fail now play a matching upload instead of skipping, best audio quality by default, and Report a bug in Account."
   }
 }
