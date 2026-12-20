@@ -8,10 +8,10 @@
     "notes": "Songs that used to skip with a source error now play a matching upload, High quality is on by default on mobile data too, a Karaoke voice slider in Sound, and Report a bug in Settings."
   },
   "windows": {
-    "version": "1.8.0",
-    "url": "https://github.com/Garuka-Perera/musify-releases/releases/download/windows-v1.8.0/Musify-Setup-1.8.0.exe",
-    "sha256": "3d043cc8abe57af7e8d8306b1c6768afd56e732cce93376f4bfc409996e40f9a",
-    "notes": "Social with private messages, community chat and charts, search with videos, lyrics translation, Last.fm and automatic updates."
+    "version": "1.8.8",
+    "url": "https://github.com/Garuka-Perera/musify-releases/releases/download/windows-v1.8.8/Tunvy-Setup-1.8.8.exe",
+    "sha256": "c27d32200124b8651736b927b661d6014eed408967534493678314b6edfd5b83",
+    "notes": "Songs YouTube won't let Tunvy stream now play through YouTube's official player instead of failing with a 403, the new Tunvy name and logo, and Report a bug in Settings."
   },
   "ios": {
     "version": "1.1.1",
